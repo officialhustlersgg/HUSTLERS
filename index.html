@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="HUSTLERS — Official Esports Organization Website for Garena Free Fire & PUBG Mobile." />
-  <meta name="theme-color" content="#05070d" />
+  <meta name="theme-color" content="#030303" />
   <title>HUSTLERS | Official Esports Organization</title>
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%238beaff'/%3E%3Cstop offset='100%25' stop-color='%237aa7ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2305070d'/%3E%3Cpath d='M16 14h9v14h14V14h9v36h-9V36H25v14h-9z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='100%25' stop-color='%238a8a8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050505'/%3E%3Cpath d='M16 14h9v14h14V14h9v36h-9V36H25v14h-9z' fill='url(%23g)'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,14 +16,14 @@
   <style>
     :root {
       color-scheme: dark;
-      --bg-void: #05070d;
-      --cyan: #8beaff;
-      --cyan-strong: #00ffff;
-      --blue: #7aa7ff;
-      --pink: #ff8bd7;
-      --gold: #ffd86b;
-      --text-main: #f7fbff;
-      --text-muted: rgba(239, 247, 255, 0.74);
+      --bg-void: #030303;
+      --glass-white: #ffffff;
+      --glass-silver: #d4d4d8;
+      --glass-muted: rgba(255, 255, 255, 0.52);
+      --glass-border: rgba(255, 255, 255, 0.16);
+      --glass-border-strong: rgba(255, 255, 255, 0.38);
+      --text-main: #ffffff;
+      --text-muted: rgba(255, 255, 255, 0.68);
       --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
       --font-display: "Orbitron", sans-serif;
       --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -46,7 +46,7 @@
 
     html {
       scroll-behavior: smooth;
-      scrollbar-color: rgba(139, 234, 255, 0.45) rgba(255, 255, 255, 0.04);
+      scrollbar-color: rgba(255, 255, 255, 0.35) rgba(255, 255, 255, 0.03);
     }
 
     body {
@@ -57,9 +57,9 @@
       color: var(--text-main);
       background-color: var(--bg-void);
       background-image:
-        radial-gradient(ellipse at 12% 8%, rgba(41, 130, 255, 0.20), transparent 36%),
-        radial-gradient(ellipse at 88% 26%, rgba(170, 91, 255, 0.14), transparent 34%),
-        radial-gradient(ellipse at 50% 92%, rgba(0, 255, 255, 0.08), transparent 40%);
+        radial-gradient(ellipse at 18% 10%, rgba(255, 255, 255, 0.09), transparent 40%),
+        radial-gradient(ellipse at 85% 24%, rgba(200, 200, 200, 0.06), transparent 38%),
+        radial-gradient(ellipse at 50% 90%, rgba(255, 255, 255, 0.05), transparent 45%);
       background-attachment: fixed;
       overflow-x: hidden;
     }
@@ -69,9 +69,9 @@
       position: fixed;
       inset: 0;
       background:
-        linear-gradient(135deg, rgba(3, 7, 17, 0.84), rgba(4, 8, 20, 0.68)),
-        radial-gradient(ellipse at 50% 0%, rgba(93, 205, 255, 0.09), transparent 60%);
-      z-index: -2;
+        linear-gradient(135deg, rgba(0, 0, 0, 0.65), rgba(10, 10, 10, 0.45)),
+        radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.08), transparent 60%);
+      z-index: -3;
       pointer-events: none;
     }
 
@@ -81,32 +81,80 @@
       inset: 0;
       pointer-events: none;
       z-index: -1;
-      opacity: 0.14;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+      opacity: 0.16;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
     }
 
-    ::selection { background: rgba(139, 234, 255, 0.3); color: #fff; }
+    ::selection { background: rgba(255, 255, 255, 0.28); color: #000; }
 
-    #ambient-particles {
+    /* =========================================================
+       3D ANIMATED MONOCHROME BACKGROUND
+       ========================================================= */
+    #bg-3d-canvas {
       position: fixed;
       inset: 0;
       width: 100%;
       height: 100%;
-      z-index: -1;
+      z-index: -2;
       pointer-events: none;
-      opacity: 0.65;
+    }
+
+    .liquid-bg-orbs {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .liquid-bg-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(75px);
+      opacity: 0.22;
+      animation: liquidFloat 14s ease-in-out infinite alternate;
+    }
+    .orb-1 {
+      width: 440px;
+      height: 440px;
+      top: -120px;
+      left: -100px;
+      background: radial-gradient(circle, #ffffff 0%, #52525b 45%, transparent 72%);
+    }
+    .orb-2 {
+      width: 380px;
+      height: 380px;
+      bottom: -100px;
+      right: -80px;
+      background: radial-gradient(circle, #e4e4e7 0%, #3f3f46 50%, transparent 74%);
+      animation-delay: -5s;
+      animation-duration: 18s;
+    }
+    .orb-3 {
+      width: 300px;
+      height: 300px;
+      top: 40%;
+      left: 55%;
+      background: radial-gradient(circle, #ffffff 0%, transparent 68%);
+      opacity: 0.1;
+      animation-delay: -9s;
+      animation-duration: 21s;
+    }
+    @keyframes liquidFloat {
+      0%   { transform: translate3d(0, 0, 0) scale(1); }
+      50%  { transform: translate3d(40px, -30px, 0) scale(1.12); }
+      100% { transform: translate3d(-30px, 35px, 0) scale(0.94); }
     }
 
     /* =========================================================
-       TRUE 3D LIQUID GLASS "H" PRELOADER
+       TRUE 3D LIQUID GLASS "H" PRELOADER (BLACK & WHITE)
        ========================================================= */
     #loader-wrapper {
       position: fixed;
       inset: 0;
       background:
-        radial-gradient(circle at 50% 48%, rgba(0, 255, 255, 0.14), transparent 45%),
-        radial-gradient(circle at 62% 55%, rgba(255, 139, 215, 0.10), transparent 50%),
-        #02040a;
+        radial-gradient(circle at 50% 48%, rgba(255, 255, 255, 0.12), transparent 45%),
+        radial-gradient(circle at 60% 55%, rgba(161, 161, 170, 0.08), transparent 52%),
+        #020202;
       display: flex;
       justify-content: center;
       align-items: center;
@@ -125,7 +173,6 @@
       perspective: 1000px;
     }
 
-    /* Volumetric caustic light pool behind the 3D H */
     .caustic-backdrop {
       position: absolute;
       width: 240px;
@@ -133,18 +180,17 @@
       border-radius: 50%;
       background: conic-gradient(
         from 0deg,
-        rgba(0, 255, 255, 0.45),
-        rgba(122, 167, 255, 0.35),
-        rgba(255, 139, 215, 0.4),
-        rgba(255, 216, 107, 0.3),
-        rgba(0, 255, 255, 0.45)
+        rgba(255, 255, 255, 0.38),
+        rgba(82, 82, 91, 0.25),
+        rgba(228, 228, 231, 0.35),
+        rgba(39, 39, 42, 0.2),
+        rgba(255, 255, 255, 0.38)
       );
       filter: blur(42px);
       animation: causticRotate 6s linear infinite;
       pointer-events: none;
     }
 
-    /* 3D World Container */
     .h-3d-world {
       position: relative;
       width: 220px;
@@ -153,7 +199,6 @@
       animation: h3dFloatSpin 3.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
     }
 
-    /* Tilted 3D Gyroscopic Glass & Spark Rings */
     .gyro-ring-3d {
       position: absolute;
       inset: -18px;
@@ -163,23 +208,22 @@
     }
 
     .gyro-ring-1 {
-      border: 1.5px solid rgba(139, 234, 255, 0.35);
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
       border-top: 2.5px solid #ffffff;
-      border-right: 2px solid var(--cyan-strong);
-      box-shadow: 0 0 18px rgba(0, 255, 255, 0.35), inset 0 0 14px rgba(139, 234, 255, 0.2);
+      border-right: 2px solid #d4d4d8;
+      box-shadow: 0 0 18px rgba(255, 255, 255, 0.28), inset 0 0 14px rgba(255, 255, 255, 0.14);
       animation: ringGyro1 2.4s linear infinite;
     }
 
     .gyro-ring-2 {
       inset: -32px;
-      border: 1px solid rgba(255, 139, 215, 0.28);
-      border-bottom: 2px solid var(--pink);
-      border-left: 2px solid var(--gold);
-      box-shadow: 0 0 16px rgba(255, 139, 215, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-bottom: 2px solid #a1a1aa;
+      border-left: 2px solid #ffffff;
+      box-shadow: 0 0 16px rgba(255, 255, 255, 0.18);
       animation: ringGyro2 3.1s linear infinite;
     }
 
-    /* The 3D Extruded "H" Stack */
     .h-extrude-stack {
       position: absolute;
       inset: 0;
@@ -205,47 +249,26 @@
       overflow: visible;
     }
 
-    /* Front Glass Bevel Specular Sweep */
     .h-front-glass {
       filter:
-        drop-shadow(0 0 14px rgba(0, 255, 255, 0.55))
-        drop-shadow(0 0 32px rgba(122, 167, 255, 0.35));
+        drop-shadow(0 0 14px rgba(255, 255, 255, 0.5))
+        drop-shadow(0 0 32px rgba(255, 255, 255, 0.22));
     }
 
-    /* Liquid Mercury/Plasma Droplets orbiting in 3D */
     .liquid-orb-3d {
       position: absolute;
       top: 50%;
       left: 50%;
       border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, #ffffff 0%, var(--cyan-strong) 45%, rgba(122, 167, 255, 0.2) 100%);
-      box-shadow: 0 0 16px var(--cyan-strong), inset 0 0 6px #ffffff;
+      background: radial-gradient(circle at 30% 30%, #ffffff 0%, #a1a1aa 50%, rgba(24, 24, 27, 0.4) 100%);
+      box-shadow: 0 0 16px rgba(255, 255, 255, 0.7), inset 0 0 6px #ffffff;
       pointer-events: none;
     }
 
-    .orb-a {
-      width: 16px;
-      height: 16px;
-      animation: orbit3dA 2.2s ease-in-out infinite;
-    }
+    .orb-a { width: 16px; height: 16px; animation: orbit3dA 2.2s ease-in-out infinite; }
+    .orb-b { width: 12px; height: 12px; opacity: 0.9; animation: orbit3dB 2.7s ease-in-out infinite; }
+    .orb-c { width: 10px; height: 10px; opacity: 0.85; animation: orbit3dC 1.9s ease-in-out infinite; }
 
-    .orb-b {
-      width: 12px;
-      height: 12px;
-      background: radial-gradient(circle at 30% 30%, #ffffff 0%, var(--pink) 55%, transparent 100%);
-      box-shadow: 0 0 14px var(--pink);
-      animation: orbit3dB 2.7s ease-in-out infinite;
-    }
-
-    .orb-c {
-      width: 10px;
-      height: 10px;
-      background: radial-gradient(circle at 30% 30%, #ffffff 0%, var(--gold) 55%, transparent 100%);
-      box-shadow: 0 0 14px var(--gold);
-      animation: orbit3dC 1.9s ease-in-out infinite;
-    }
-
-    /* Spark Particle Canvas */
     #loader-spark-canvas {
       position: absolute;
       inset: 0;
@@ -255,7 +278,6 @@
       pointer-events: none;
     }
 
-    /* Bottom Glass HUD Pill */
     .loader-hud {
       position: absolute;
       bottom: 16px;
@@ -272,7 +294,7 @@
       font-weight: 800;
       letter-spacing: 6px;
       color: #ffffff;
-      text-shadow: 0 0 14px rgba(0, 255, 255, 0.75);
+      text-shadow: 0 0 14px rgba(255, 255, 255, 0.6);
     }
 
     .glass-bar-shell {
@@ -281,9 +303,9 @@
       padding: 1px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.25);
       backdrop-filter: blur(10px);
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.25);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.25);
       overflow: hidden;
     }
 
@@ -291,16 +313,15 @@
       width: 0%;
       height: 100%;
       border-radius: 999px;
-      background: linear-gradient(90deg, var(--cyan-strong), #ffffff 50%, var(--pink));
-      box-shadow: 0 0 12px var(--cyan-strong);
+      background: linear-gradient(90deg, #71717a, #ffffff 55%, #a1a1aa);
+      box-shadow: 0 0 12px rgba(255, 255, 255, 0.85);
       transition: width 0.08s linear;
     }
 
-    /* 3D Ignition & Warp Exit */
     #loader-wrapper.loader-ignite .h-3d-world {
       animation: none;
       transform: rotateX(0deg) rotateY(0deg) scale(1.28);
-      filter: brightness(1.75);
+      filter: brightness(1.7);
       transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1), filter 0.35s ease;
     }
 
@@ -309,27 +330,14 @@
       visibility: hidden;
     }
 
-    @keyframes causticRotate {
-      to { transform: rotate(360deg); }
-    }
+    @keyframes causticRotate { to { transform: rotate(360deg); } }
 
-    /* True 3D sculptural showcase motion */
     @keyframes h3dFloatSpin {
-      0% {
-        transform: translateY(0px) rotateX(14deg) rotateY(-26deg) rotateZ(-4deg);
-      }
-      25% {
-        transform: translateY(-8px) rotateX(-10deg) rotateY(22deg) rotateZ(3deg);
-      }
-      50% {
-        transform: translateY(0px) rotateX(-16deg) rotateY(32deg) rotateZ(5deg);
-      }
-      75% {
-        transform: translateY(-6px) rotateX(12deg) rotateY(-18deg) rotateZ(-2deg);
-      }
-      100% {
-        transform: translateY(0px) rotateX(14deg) rotateY(-26deg) rotateZ(-4deg);
-      }
+      0%   { transform: translateY(0px) rotateX(14deg) rotateY(-26deg) rotateZ(-4deg); }
+      25%  { transform: translateY(-8px) rotateX(-10deg) rotateY(22deg) rotateZ(3deg); }
+      50%  { transform: translateY(0px) rotateX(-16deg) rotateY(32deg) rotateZ(5deg); }
+      75%  { transform: translateY(-6px) rotateX(12deg) rotateY(-18deg) rotateZ(-2deg); }
+      100% { transform: translateY(0px) rotateX(14deg) rotateY(-26deg) rotateZ(-4deg); }
     }
 
     @keyframes ringGyro1 {
@@ -358,7 +366,7 @@
     }
 
     /* =========================================================
-       MAIN GLASS SHELL & COMPONENTS
+       MAIN BLACK & WHITE LIQUID GLASS SHELL
        ========================================================= */
     .app-shell {
       width: 100%;
@@ -374,13 +382,22 @@
     .glass-panel {
       position: relative;
       isolation: isolate;
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.085), rgba(255, 255, 255, 0.025) 55%, rgba(139, 234, 255, 0.035));
-      border: 1px solid rgba(255, 255, 255, 0.13);
-      border-top-color: rgba(255, 255, 255, 0.24);
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.085) 0%,
+        rgba(255, 255, 255, 0.025) 50%,
+        rgba(255, 255, 255, 0.05) 100%
+      );
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-top-color: rgba(255, 255, 255, 0.34);
+      border-left-color: rgba(255, 255, 255, 0.22);
       border-radius: 26px;
-      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(26px) saturate(155%);
-      -webkit-backdrop-filter: blur(26px) saturate(155%);
+      box-shadow:
+        0 24px 64px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(28px) saturate(110%);
+      -webkit-backdrop-filter: blur(28px) saturate(110%);
       overflow: hidden;
       transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s var(--ease-out);
       margin-bottom: 24px;
@@ -391,25 +408,34 @@
       inset: 0;
       pointer-events: none;
       z-index: -1;
-      background: linear-gradient(115deg, rgba(255, 255, 255, 0.10), transparent 24%, transparent 68%, rgba(139, 234, 255, 0.045));
-      opacity: 0.78;
+      background: linear-gradient(
+        118deg,
+        rgba(255, 255, 255, 0.12) 0%,
+        transparent 28%,
+        transparent 68%,
+        rgba(255, 255, 255, 0.06) 100%
+      );
+      opacity: 0.85;
     }
     .glass-panel:hover {
-      border-color: rgba(139, 234, 255, 0.25);
-      box-shadow: 0 26px 70px rgba(0, 0, 0, 0.38), 0 0 36px rgba(75, 184, 255, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.11);
+      border-color: rgba(255, 255, 255, 0.28);
+      box-shadow:
+        0 28px 72px rgba(0, 0, 0, 0.72),
+        0 0 36px rgba(255, 255, 255, 0.06),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
     }
 
     .liquid-text {
       font-family: var(--font-display);
       color: var(--text-main);
-      text-shadow: 0 0 22px rgba(139, 234, 255, 0.16);
+      text-shadow: 0 0 22px rgba(255, 255, 255, 0.18);
       letter-spacing: 0.04em;
     }
     .section-kicker {
       font-family: var(--font-display);
       font-size: 11px;
       letter-spacing: 3px;
-      color: var(--cyan);
+      color: rgba(255, 255, 255, 0.72);
       text-transform: uppercase;
       margin-bottom: 10px;
       display: inline-block;
@@ -425,12 +451,12 @@
       flex-direction: column;
       gap: 12px;
       padding: 14px 9px;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025));
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(255, 255, 255, 0.18);
       border-radius: 40px;
-      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.1);
-      backdrop-filter: blur(26px) saturate(160%);
-      -webkit-backdrop-filter: blur(26px) saturate(160%);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(26px);
+      -webkit-backdrop-filter: blur(26px);
       z-index: 950;
     }
     .social-link {
@@ -447,16 +473,16 @@
     .social-link svg {
       width: 17px;
       height: 17px;
-      fill: rgba(240, 249, 255, 0.72);
+      fill: rgba(255, 255, 255, 0.72);
       transition: fill 0.25s ease, transform 0.25s ease;
     }
     .social-link:hover {
-      background: rgba(139, 234, 255, 0.13);
-      border-color: rgba(139, 234, 255, 0.24);
-      box-shadow: 0 0 20px rgba(139, 234, 255, 0.14);
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.38);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.18);
       transform: scale(1.08);
     }
-    .social-link:hover svg { fill: var(--cyan); }
+    .social-link:hover svg { fill: #ffffff; }
 
     /* Header */
     .header {
@@ -484,13 +510,13 @@
       width: 40px;
       height: 40px;
       border-radius: 13px;
-      background: linear-gradient(145deg, rgba(139, 234, 255, 0.22), rgba(122, 167, 255, 0.08));
-      border: 1px solid rgba(139, 234, 255, 0.28);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 0 24px rgba(139, 234, 255, 0.12);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.05));
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 0 22px rgba(255, 255, 255, 0.12);
       font-family: var(--font-display);
       font-weight: 900;
       font-size: 18px;
-      color: var(--cyan);
+      color: #ffffff;
     }
     .brand-title {
       font-family: var(--font-display);
@@ -503,8 +529,7 @@
       display: block;
       font-size: 9px;
       letter-spacing: 2px;
-      color: var(--cyan);
-      opacity: 0.78;
+      color: rgba(255, 255, 255, 0.68);
       margin-top: 2px;
     }
 
@@ -524,7 +549,7 @@
       font-size: 10.5px;
       letter-spacing: 1.8px;
       color: #fff;
-      opacity: 0.72;
+      opacity: 0.68;
       padding: 6px 4px;
       transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
       text-transform: uppercase;
@@ -538,17 +563,17 @@
       width: 0;
       height: 2px;
       border-radius: 4px;
-      background: linear-gradient(90deg, var(--blue), var(--cyan));
-      box-shadow: 0 0 8px var(--cyan-strong);
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.4), #ffffff, rgba(255, 255, 255, 0.4));
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
       transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
       transform: translateX(-50%);
     }
     .nav-links li:hover .nav-link-item,
     .nav-links li.active .nav-link-item {
       opacity: 1;
-      color: var(--cyan);
+      color: #ffffff;
       letter-spacing: 2.2px;
-      text-shadow: 0 0 18px rgba(139, 234, 255, 0.42);
+      text-shadow: 0 0 16px rgba(255, 255, 255, 0.5);
     }
     .nav-links li:hover::after,
     .nav-links li.active::after { width: 100%; }
@@ -558,8 +583,8 @@
       width: 44px;
       height: 44px;
       border-radius: 14px;
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.22);
       color: #fff;
       cursor: pointer;
       align-items: center;
@@ -573,7 +598,7 @@
       display: block;
       width: 20px;
       height: 2px;
-      background: var(--cyan);
+      background: #ffffff;
       border-radius: 2px;
       transition: transform 0.3s ease, opacity 0.3s ease;
     }
@@ -597,51 +622,54 @@
       text-transform: uppercase;
       text-decoration: none;
       cursor: pointer;
-      border: 1px solid rgba(139, 234, 255, 0.32);
-      background: linear-gradient(135deg, rgba(139, 234, 255, 0.18), rgba(122, 167, 255, 0.08));
-      color: var(--cyan);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 10px 28px rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.06));
+      color: #ffffff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 10px 28px rgba(0, 0, 0, 0.42);
       transition: all 0.32s var(--ease-out);
     }
     .glass-btn:hover {
       transform: translateY(-3px);
-      border-color: var(--cyan);
-      background: linear-gradient(135deg, rgba(139, 234, 255, 0.32), rgba(122, 167, 255, 0.16));
-      color: #fff;
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35), 0 0 26px rgba(139, 234, 255, 0.25);
+      border-color: #ffffff;
+      background: linear-gradient(135deg, #ffffff, #e4e4e7);
+      color: #050505;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 28px rgba(255, 255, 255, 0.28);
     }
     .glass-btn.secondary {
       border-color: rgba(255, 255, 255, 0.18);
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
-      color: #f7fbff;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+      color: rgba(255, 255, 255, 0.88);
     }
     .glass-btn.secondary:hover {
-      border-color: rgba(255, 139, 215, 0.45);
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35), 0 0 24px rgba(255, 139, 215, 0.18);
+      border-color: rgba(255, 255, 255, 0.65);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08));
+      color: #ffffff;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45), 0 0 24px rgba(255, 255, 255, 0.18);
     }
     .glass-btn.gold-btn {
-      border-color: rgba(255, 216, 107, 0.45);
-      background: linear-gradient(135deg, rgba(255, 216, 107, 0.22), rgba(245, 158, 11, 0.08));
-      color: var(--gold);
+      border-color: rgba(255, 255, 255, 0.55);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.28), rgba(161, 161, 170, 0.1));
+      color: #ffffff;
     }
     .glass-btn.gold-btn:hover {
-      border-color: var(--gold);
-      color: #fff;
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35), 0 0 26px rgba(255, 216, 107, 0.28);
+      border-color: #ffffff;
+      background: #ffffff;
+      color: #000000;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 32px rgba(255, 255, 255, 0.35);
     }
 
     .hero-panel { padding: clamp(32px, 5vw, 56px); text-align: center; position: relative; }
     .hero-orb {
       position: absolute;
-      width: 320px;
-      height: 320px;
+      width: 340px;
+      height: 340px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(139, 234, 255, 0.16), transparent 70%);
-      top: -110px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.16), transparent 70%);
+      top: -120px;
       left: 50%;
       transform: translateX(-50%);
       pointer-events: none;
-      filter: blur(20px);
+      filter: blur(26px);
     }
     .hero-title {
       font-family: var(--font-display);
@@ -649,15 +677,15 @@
       font-weight: 900;
       letter-spacing: clamp(6px, 1.8vw, 18px);
       margin: 8px 0 14px;
-      background: linear-gradient(135deg, #ffffff 20%, #8beaff 55%, #7aa7ff 85%, #ff8bd7 100%);
+      background: linear-gradient(180deg, #ffffff 0%, #e4e4e7 48%, #71717a 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 0 28px rgba(139, 234, 255, 0.22));
+      filter: drop-shadow(0 0 28px rgba(255, 255, 255, 0.2));
       animation: heroGlowPulse 5s ease-in-out infinite alternate;
     }
     @keyframes heroGlowPulse {
-      0% { filter: drop-shadow(0 0 18px rgba(139, 234, 255, 0.18)); }
-      100% { filter: drop-shadow(0 0 36px rgba(139, 234, 255, 0.36)); }
+      0% { filter: drop-shadow(0 0 16px rgba(255, 255, 255, 0.14)); }
+      100% { filter: drop-shadow(0 0 36px rgba(255, 255, 255, 0.34)); }
     }
     .hero-subtitle {
       max-width: 700px;
@@ -673,15 +701,16 @@
     .panel-pad { padding: clamp(22px, 3.5vw, 34px); }
     .sub-glass-card {
       background: linear-gradient(135deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.015));
-      border: 1px solid rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-top-color: rgba(255, 255, 255, 0.24);
       border-radius: 20px;
       padding: 22px;
       transition: transform 0.3s var(--ease-out), border-color 0.3s ease, box-shadow 0.3s ease;
     }
     .sub-glass-card:hover {
       transform: translateY(-4px);
-      border-color: rgba(139, 234, 255, 0.32);
-      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.32);
+      border-color: rgba(255, 255, 255, 0.34);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.52), 0 0 24px rgba(255, 255, 255, 0.05);
     }
 
     .game-art-banner {
@@ -689,10 +718,10 @@
       aspect-ratio: 16 / 9;
       border-radius: 16px;
       overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.18);
       margin-bottom: 18px;
       position: relative;
-      background: #090d18;
+      background: #050505;
     }
     .game-art-banner img {
       width: 100%;
@@ -711,9 +740,9 @@
       font-family: var(--font-display);
       font-size: 9px;
       letter-spacing: 1.5px;
-      background: rgba(5, 7, 13, 0.72);
-      border: 1px solid rgba(139, 234, 255, 0.35);
-      color: var(--cyan);
+      background: rgba(0, 0, 0, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #ffffff;
       backdrop-filter: blur(12px);
     }
 
@@ -724,13 +753,13 @@
       padding: 18px 20px;
       border-radius: 18px;
       background: rgba(255, 255, 255, 0.035);
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      border-left: 3px solid var(--cyan);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-left: 3px solid #ffffff;
       transition: all 0.3s ease;
     }
     .announcement-item:hover {
-      background: rgba(139, 234, 255, 0.05);
-      border-color: rgba(139, 234, 255, 0.28);
+      background: rgba(255, 255, 255, 0.065);
+      border-color: rgba(255, 255, 255, 0.32);
     }
     .announcement-meta {
       display: flex;
@@ -741,7 +770,7 @@
       font-family: var(--font-display);
       font-size: 10px;
       letter-spacing: 1.4px;
-      color: var(--cyan);
+      color: rgba(255, 255, 255, 0.78);
     }
 
     #toast-notice {
@@ -751,14 +780,14 @@
       z-index: 9999;
       padding: 12px 18px;
       border-radius: 14px;
-      background: rgba(8, 14, 28, 0.88);
-      border: 1px solid rgba(139, 234, 255, 0.38);
+      background: rgba(10, 10, 10, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.38);
       backdrop-filter: blur(20px);
-      color: var(--cyan);
+      color: #ffffff;
       font-family: var(--font-display);
       font-size: 10px;
       letter-spacing: 1.4px;
-      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65);
       opacity: 0;
       transform: translateY(14px);
       pointer-events: none;
@@ -786,13 +815,13 @@
         top: calc(100% + 10px);
         left: 0;
         right: 0;
-        background: rgba(7, 11, 22, 0.94);
-        border: 1px solid rgba(139, 234, 255, 0.22);
+        background: rgba(8, 8, 8, 0.94);
+        border: 1px solid rgba(255, 255, 255, 0.22);
         border-radius: 20px;
         padding: 16px;
         backdrop-filter: blur(28px);
         -webkit-backdrop-filter: blur(28px);
-        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
         display: none;
       }
       .nav-links.mobile-open { display: block; }
@@ -813,7 +842,15 @@
   </style>
 </head>
 <body>
-  <canvas id="ambient-particles" aria-hidden="true"></canvas>
+  <!-- Liquid Glass Ambient Background Orbs -->
+  <div class="liquid-bg-orbs" aria-hidden="true">
+    <div class="liquid-bg-orb orb-1"></div>
+    <div class="liquid-bg-orb orb-2"></div>
+    <div class="liquid-bg-orb orb-3"></div>
+  </div>
+
+  <!-- Interactive 3D Animated Monochrome Scene -->
+  <canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
 
   <!-- True 3D Extruded Liquid Glass "H" Preloader -->
   <div id="loader-wrapper" role="status" aria-label="Loading HUSTLERS Esports Platform">
@@ -821,23 +858,18 @@
       <div class="caustic-backdrop"></div>
 
       <div class="h-3d-world">
-        <!-- Tilted 3D Orbital Glass & Spark Rings -->
         <div class="gyro-ring-3d gyro-ring-1"></div>
         <div class="gyro-ring-3d gyro-ring-2"></div>
 
-        <!-- 3D Orbiting Liquid Mercury/Plasma Droplets -->
         <div class="liquid-orb-3d orb-a"></div>
         <div class="liquid-orb-3d orb-b"></div>
         <div class="liquid-orb-3d orb-c"></div>
 
-        <!-- Multi-Slice 3D Extruded Glass H Monolith (Populated by JS) -->
         <div class="h-extrude-stack" id="h-extrude-stack"></div>
       </div>
 
-      <!-- Flying Electric Sparks Canvas -->
       <canvas id="loader-spark-canvas" width="360" height="360" aria-hidden="true"></canvas>
 
-      <!-- Minimal Glass HUD -->
       <div class="loader-hud">
         <div class="loader-brand-tag">HUSTLERS</div>
         <div class="glass-bar-shell" aria-hidden="true">
@@ -871,7 +903,7 @@
           <li><a class="nav-link-item" href="games.html">Games</a></li>
           <li><a class="nav-link-item" href="team.html">Team</a></li>
           <li><a class="nav-link-item" href="contact.html">Contact</a></li>
-          <li><a class="nav-link-item" href="rules.html">Rules &amp; Regulations</a></li>
+          <li><a class="nav-link-item" href="rules.html">Rules & Regulations</a></li>
         </ul>
       </nav>
     </header>
@@ -893,7 +925,7 @@
 
       <section class="glass-panel panel-pad">
         <span class="section-kicker">// ABOUT THE ORGANIZATION</span>
-        <h2 class="liquid-text" style="font-size: clamp(22px, 3.2vw, 30px); margin: 0 0 14px;">WHO WE ARE &amp; WHY WE EXIST</h2>
+        <h2 class="liquid-text" style="font-size: clamp(22px, 3.2vw, 30px); margin: 0 0 14px;">WHO WE ARE & WHY WE EXIST</h2>
         <p style="color: var(--text-muted); line-height: 1.8; margin: 0 0 22px;">
           <strong>HUSTLERS</strong> was established to unite dedicated mobile esports athletes under a structured, supportive, and competitive banner. Rather than chasing short-term hype, we focus on long-term growth—developing disciplined communication, tactical coordination, and healthy balance between competitive gaming, education, and personal responsibilities.
         </p>
@@ -915,7 +947,7 @@
           </div>
           <div class="sub-glass-card">
             <div class="section-kicker" style="font-size: 9.5px;">03 // CORE VALUES</div>
-            <h3 class="liquid-text" style="font-size: 15px; margin: 0 0 8px;">Integrity &amp; Unity</h3>
+            <h3 class="liquid-text" style="font-size: 15px; margin: 0 0 8px;">Integrity & Unity</h3>
             <p style="color: var(--text-muted); font-size: 13.5px; line-height: 1.65; margin: 0;">
               Zero toxicity, transparent communication with management, punctual schedules, and unwavering support for every teammate.
             </p>
@@ -959,14 +991,14 @@
           <span class="section-kicker">// LEADERSHIP</span>
           <h3 class="liquid-text" style="font-size: 20px; margin: 0 0 10px;">FOUR FOUNDERS. ONE VISION.</h3>
           <p style="color: var(--text-muted); font-size: 14px; line-height: 1.7; margin: 0 0 18px;">
-            HUSTLERS is guided by four dedicated founders—led by our Founder, Manager, Developer &amp; Mastermind alongside our core founders and co-founders overseeing operations and squad synergy.
+            HUSTLERS is guided by four dedicated founders—led by our Founder, Manager, Developer & Mastermind alongside our core founders and co-founders overseeing operations and squad synergy.
           </p>
           <a href="team.html" class="glass-btn gold-btn">Meet The Founders</a>
         </div>
 
         <div class="glass-panel panel-pad" style="margin-bottom: 0;">
           <span class="section-kicker">// COMMUNITY HUB</span>
-          <h3 class="liquid-text" style="font-size: 20px; margin: 0 0 10px;">OFFICIAL DISCORD &amp; SOCIALS</h3>
+          <h3 class="liquid-text" style="font-size: 20px; margin: 0 0 10px;">OFFICIAL DISCORD & SOCIALS</h3>
           <p style="color: var(--text-muted); font-size: 14px; line-height: 1.7; margin: 0 0 18px;">
             All official notices, practice schedules, announcements, and community discussions take place inside our Discord server and verified channels.
           </p>
@@ -981,7 +1013,7 @@
         <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px;">
           <div>
             <span class="section-kicker">// OFFICIAL BULLETIN</span>
-            <h2 class="liquid-text" style="font-size: clamp(20px, 3vw, 28px); margin: 0;">ANNOUNCEMENTS &amp; UPDATES</h2>
+            <h2 class="liquid-text" style="font-size: clamp(20px, 3vw, 28px); margin: 0;">ANNOUNCEMENTS & UPDATES</h2>
           </div>
           <span style="font-family: var(--font-display); font-size: 10px; letter-spacing: 1.5px; color: var(--text-muted);">
             EDITABLE IN CONFIG
@@ -998,7 +1030,7 @@
           Static GitHub Pages Edition • Client-side deterrents active.
         </div>
       </div>
-      <a id="footer-email-link" href="#" style="color: var(--cyan); text-decoration: none; font-family: var(--font-display); font-size: 11px; letter-spacing: 1.4px;"></a>
+      <a id="footer-email-link" href="#" style="color: #ffffff; text-decoration: none; font-family: var(--font-display); font-size: 11px; letter-spacing: 1.4px;"></a>
     </footer>
   </div>
 
@@ -1057,7 +1089,7 @@
     }
 
     function createDivisionArtwork(title, subtitle, accent1, accent2) {
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#060913"/><stop offset="50%" stop-color="${accent1}" stop-opacity="0.28"/><stop offset="100%" stop-color="#05070d"/></linearGradient><linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="${accent1}"/><stop offset="100%" stop-color="${accent2}"/></linearGradient></defs><rect width="800" height="450" fill="url(#bg)"/><polygon points="400,68 485,155 400,242 315,155" fill="none" stroke="url(#stroke)" stroke-width="3" opacity="0.8"/><text x="400" y="166" text-anchor="middle" fill="#ffffff" font-family="Orbitron, sans-serif" font-weight="900" font-size="34" letter-spacing="4">H</text><text x="400" y="305" text-anchor="middle" fill="#ffffff" font-family="Orbitron, sans-serif" font-weight="900" font-size="36" letter-spacing="6">${title}</text><text x="400" y="344" text-anchor="middle" fill="${accent1}" font-family="Orbitron, sans-serif" font-weight="700" font-size="14" letter-spacing="5">${subtitle}</text></svg>`;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#050505"/><stop offset="50%" stop-color="${accent1}" stop-opacity="0.18"/><stop offset="100%" stop-color="#000000"/></linearGradient><linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="${accent1}"/><stop offset="100%" stop-color="${accent2}"/></linearGradient></defs><rect width="800" height="450" fill="url(#bg)"/><polygon points="400,68 485,155 400,242 315,155" fill="none" stroke="url(#stroke)" stroke-width="3" opacity="0.85"/><polygon points="400,90 463,155 400,220 337,155" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"/><text x="400" y="166" text-anchor="middle" fill="#ffffff" font-family="Orbitron, sans-serif" font-weight="900" font-size="34" letter-spacing="4">H</text><text x="400" y="305" text-anchor="middle" fill="#ffffff" font-family="Orbitron, sans-serif" font-weight="900" font-size="36" letter-spacing="6">${title}</text><text x="400" y="344" text-anchor="middle" fill="rgba(255,255,255,0.72)" font-family="Orbitron, sans-serif" font-weight="700" font-size="14" letter-spacing="5">${subtitle}</text></svg>`;
       return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
     }
 
@@ -1065,8 +1097,8 @@
       const tc = HUSTLERS_DATA.teamContact;
       const mailtoTeam = "mailto:" + encodeURIComponent(tc.email) + "?subject=" + encodeURIComponent("HUSTLERS Official Inquiry");
 
-      document.getElementById("home-ff-art").src = createDivisionArtwork("FREE FIRE", "GARENA DIVISION • HUSTLERS", "#8beaff", "#7aa7ff");
-      document.getElementById("home-pubg-art").src = createDivisionArtwork("PUBG MOBILE", "TACTICAL DIVISION • HUSTLERS", "#7aa7ff", "#ff8bd7");
+      document.getElementById("home-ff-art").src = createDivisionArtwork("FREE FIRE", "GARENA DIVISION • HUSTLERS", "#ffffff", "#71717a");
+      document.getElementById("home-pubg-art").src = createDivisionArtwork("PUBG MOBILE", "TACTICAL DIVISION • HUSTLERS", "#e4e4e7", "#52525b");
 
       document.getElementById("hero-discord-btn").href = safeUrl(tc.discord) || "#";
       document.getElementById("community-discord-btn").href = safeUrl(tc.discord) || "#";
@@ -1094,74 +1126,264 @@
       `).join("");
     }
 
-    function initAmbientParticles() {
-      const canvas = document.getElementById("ambient-particles");
-      if (!canvas || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    /* =========================================================
+       3D ANIMATED BACKGROUND ENGINE (Pure Canvas, Zero Deps)
+       - Scrolling 3D perspective wireframe floor
+       - Floating rotating 3D octahedrons & cubes
+       - Depth-sorted star/dust field with mouse parallax
+       ========================================================= */
+    function init3DBackground() {
+      const canvas = document.getElementById("bg-3d-canvas");
+      if (!canvas) return;
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       const ctx = canvas.getContext("2d");
-      let width = (canvas.width = window.innerWidth);
-      let height = (canvas.height = window.innerHeight);
-      window.addEventListener("resize", () => {
-        width = canvas.width = window.innerWidth;
-        height = canvas.height = window.innerHeight;
-      });
-      const count = width < 768 ? 22 : 42;
-      const particles = Array.from({ length: count }, () => ({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        r: Math.random() * 1.8 + 0.6,
-        vx: (Math.random() - 0.5) * 0.28,
-        vy: (Math.random() - 0.5) * 0.28,
-        alpha: Math.random() * 0.45 + 0.15
+
+      let width = 0;
+      let height = 0;
+      let dpr = 1;
+
+      function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        canvas.style.width = width + "px";
+        canvas.style.height = height + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resize();
+      window.addEventListener("resize", resize);
+
+      let targetMX = 0, targetMY = 0;
+      let mx = 0, my = 0;
+      window.addEventListener("mousemove", (e) => {
+        targetMX = (e.clientX / width - 0.5) * 2;
+        targetMY = (e.clientY / height - 0.5) * 2;
+      }, { passive: true });
+
+      const FOV = 520;
+      function project(x, y, z, cx, cy) {
+        const scale = FOV / (FOV + z);
+        return { x: cx + x * scale, y: cy + y * scale, scale };
+      }
+
+      function rotate3D(p, rx, ry, rz) {
+        let { x, y, z } = p;
+        // X
+        let cy = Math.cos(rx), sy = Math.sin(rx);
+        let y1 = y * cy - z * sy;
+        let z1 = y * sy + z * cy;
+        y = y1; z = z1;
+        // Y
+        let cx = Math.cos(ry), sx = Math.sin(ry);
+        let x2 = x * cx + z * sx;
+        let z2 = -x * sx + z * cx;
+        x = x2; z = z2;
+        // Z
+        let cz = Math.cos(rz), sz = Math.sin(rz);
+        let x3 = x * cz - y * sz;
+        let y3 = x * sz + y * cz;
+        return { x: x3, y: y3, z };
+      }
+
+      // 3D Geometry definitions
+      const octaVerts = [
+        { x: 0, y: -1, z: 0 }, { x: 1, y: 0, z: 0 }, { x: 0, y: 0, z: 1 },
+        { x: -1, y: 0, z: 0 }, { x: 0, y: 0, z: -1 }, { x: 0, y: 1, z: 0 }
+      ];
+      const octaEdges = [
+        [0,1],[0,2],[0,3],[0,4],[5,1],[5,2],[5,3],[5,4],[1,2],[2,3],[3,4],[4,1]
+      ];
+
+      const cubeVerts = [
+        { x:-1, y:-1, z:-1 }, { x: 1, y:-1, z:-1 }, { x: 1, y: 1, z:-1 }, { x:-1, y: 1, z:-1 },
+        { x:-1, y:-1, z: 1 }, { x: 1, y:-1, z: 1 }, { x: 1, y: 1, z: 1 }, { x:-1, y: 1, z: 1 }
+      ];
+      const cubeEdges = [
+        [0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]
+      ];
+
+      const shapes = Array.from({ length: width < 768 ? 5 : 8 }, (_, i) => ({
+        type: i % 2 === 0 ? "octa" : "cube",
+        x: (Math.random() - 0.5) * 900,
+        y: (Math.random() - 0.5) * 460 - 40,
+        z: 180 + Math.random() * 520,
+        size: 36 + Math.random() * 54,
+        rx: Math.random() * Math.PI,
+        ry: Math.random() * Math.PI,
+        rz: Math.random() * Math.PI,
+        vrx: (Math.random() - 0.5) * 0.008,
+        vry: (Math.random() - 0.5) * 0.01,
+        vrz: (Math.random() - 0.5) * 0.005,
+        floatPhase: Math.random() * Math.PI * 2
       }));
-      function draw() {
+
+      // Floating 3D particle field
+      const dustCount = width < 768 ? 45 : 85;
+      const dust = Array.from({ length: dustCount }, () => ({
+        x: (Math.random() - 0.5) * 1400,
+        y: (Math.random() - 0.5) * 900,
+        z: Math.random() * 900 + 80,
+        r: Math.random() * 1.8 + 0.6,
+        speed: 0.35 + Math.random() * 0.65
+      }));
+
+      let time = 0;
+
+      function render() {
         ctx.clearRect(0, 0, width, height);
-        for (const p of particles) {
-          p.x = (p.x + p.vx + width) % width;
-          p.y = (p.y + p.vy + height) % height;
+
+        mx += (targetMX - mx) * 0.04;
+        my += (targetMY - my) * 0.04;
+
+        const cx = width * 0.5 - mx * 36;
+        const cy = height * 0.5 - my * 22;
+
+        // 1. Scrolling 3D perspective wireframe floor
+        const horizonY = cy + height * 0.08;
+        const gridSpacing = 90;
+        const gridDepth = 1600;
+        const gridWidth = 1800;
+        const zOffset = (time * 38) % gridSpacing;
+
+        ctx.save();
+        // Horizontal lines moving toward viewer
+        for (let z = 120; z < gridDepth; z += gridSpacing) {
+          const curZ = z - zOffset;
+          if (curZ <= 10) continue;
+          const alpha = Math.max(0, 1 - curZ / gridDepth) * 0.16;
+          const p1 = project(-gridWidth, 240, curZ, cx, horizonY);
+          const p2 = project(gridWidth, 240, curZ, cx, horizonY);
           ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(139, 234, 255, ${p.alpha})`;
+          ctx.moveTo(p1.x, p1.y);
+          ctx.lineTo(p2.x, p2.y);
+          ctx.strokeStyle = `rgba(255, 255, 255, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+        // Perspective radial lines
+        for (let x = -gridWidth; x <= gridWidth; x += 140) {
+          const pNear = project(x, 240, 20, cx, horizonY);
+          const pFar = project(x, 240, gridDepth, cx, horizonY);
+          const grad = ctx.createLinearGradient(pNear.x, pNear.y, pFar.x, pFar.y);
+          grad.addColorStop(0, "rgba(255, 255, 255, 0.18)");
+          grad.addColorStop(0.55, "rgba(255, 255, 255, 0.06)");
+          grad.addColorStop(1, "rgba(255, 255, 255, 0)");
+          ctx.beginPath();
+          ctx.moveTo(pNear.x, pNear.y);
+          ctx.lineTo(pFar.x, pFar.y);
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+        ctx.restore();
+
+        // 2. Central giant subtle rotating liquid-glass halo ring in 3D space
+        ctx.save();
+        const ringSegments = 72;
+        const ringR = Math.min(width, height) * 0.34;
+        ctx.beginPath();
+        for (let i = 0; i <= ringSegments; i++) {
+          const a = (i / ringSegments) * Math.PI * 2;
+          let pt = { x: Math.cos(a) * ringR, y: Math.sin(a) * ringR, z: 0 };
+          pt = rotate3D(pt, 0.9 + my * 0.18, time * 0.18 + mx * 0.2, time * 0.08);
+          const proj = project(pt.x, pt.y, pt.z + 420, cx, cy - 20);
+          if (i === 0) ctx.moveTo(proj.x, proj.y);
+          else ctx.lineTo(proj.x, proj.y);
+        }
+        ctx.strokeStyle = "rgba(255, 255, 255, 0.11)";
+        ctx.lineWidth = 1.4;
+        ctx.stroke();
+        ctx.restore();
+
+        // 3. Floating 3D polyhedra (octahedrons & cubes)
+        for (const s of shapes) {
+          if (!reducedMotion) {
+            s.rx += s.vrx;
+            s.ry += s.vry;
+            s.rz += s.vrz;
+          }
+          const bob = Math.sin(time * 0.9 + s.floatPhase) * 18;
+          const verts = s.type === "octa" ? octaVerts : cubeVerts;
+          const edges = s.type === "octa" ? octaEdges : cubeEdges;
+
+          const projected = verts.map((v) => {
+            const r = rotate3D({ x: v.x * s.size, y: v.y * s.size, z: v.z * s.size }, s.rx, s.ry, s.rz);
+            return project(r.x + s.x, r.y + s.y + bob, r.z + s.z, cx, cy);
+          });
+
+          const depthAlpha = Math.max(0.08, Math.min(0.28, 1 - s.z / 820));
+          ctx.beginPath();
+          for (const [a, b] of edges) {
+            ctx.moveTo(projected[a].x, projected[a].y);
+            ctx.lineTo(projected[b].x, projected[b].y);
+          }
+          ctx.strokeStyle = `rgba(255, 255, 255, ${depthAlpha.toFixed(3)})`;
+          ctx.lineWidth = 1.1;
+          ctx.stroke();
+        }
+
+        // 4. Depth-moving dust particles
+        for (const p of dust) {
+          if (!reducedMotion) {
+            p.z -= p.speed;
+            if (p.z < 30) {
+              p.z = 920;
+              p.x = (Math.random() - 0.5) * 1400;
+              p.y = (Math.random() - 0.5) * 900;
+            }
+          }
+          const proj = project(p.x, p.y, p.z, cx, cy);
+          if (proj.x < -10 || proj.x > width + 10 || proj.y < -10 || proj.y > height + 10) continue;
+          const alpha = Math.max(0.05, Math.min(0.65, 1 - p.z / 920));
+          const rad = Math.max(0.5, p.r * proj.scale * 1.4);
+          ctx.beginPath();
+          ctx.arc(proj.x, proj.y, rad, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 255, 255, ${alpha.toFixed(3)})`;
           ctx.fill();
         }
-        requestAnimationFrame(draw);
+
+        if (!reducedMotion) {
+          time += 0.016;
+          requestAnimationFrame(render);
+        }
       }
-      requestAnimationFrame(draw);
+
+      render();
     }
 
-    /* Build True 18-Layer 3D Extruded Liquid Glass "H" Monolith */
+    /* Build True 18-Layer 3D Extruded Liquid Glass "H" Monolith (Monochrome) */
     function build3DLiquidGlassH() {
       const stack = document.getElementById("h-extrude-stack");
       if (!stack) return;
 
-      // Custom sculpted beveled esports "H" vector path
       const hPath = "M 18 12 L 50 12 L 56 20 L 56 66 L 94 66 L 94 20 L 100 12 L 132 12 L 138 20 L 138 144 L 132 152 L 100 152 L 94 144 L 94 96 L 56 96 L 56 144 L 50 152 L 18 152 L 12 144 L 12 20 Z";
 
       const layers = 18;
-      const depth = 30; // Total 3D extrusion thickness in px
+      const depth = 30;
       let html = "";
 
       for (let i = 0; i < layers; i++) {
-        const progress = i / (layers - 1); // 0 = back face, 1 = front face
+        const progress = i / (layers - 1);
         const z = ((progress - 0.5) * depth).toFixed(2);
         const isFront = i === layers - 1;
         const isBack = i === 0;
         const isCore = i === Math.floor(layers / 2);
 
-        let fill = "rgba(139, 234, 255, 0.045)";
-        let stroke = "rgba(139, 234, 255, 0.16)";
+        let fill = "rgba(255, 255, 255, 0.04)";
+        let stroke = "rgba(255, 255, 255, 0.16)";
         let strokeWidth = "1.2";
 
         if (isBack) {
-          fill = "rgba(122, 167, 255, 0.18)";
-          stroke = "rgba(255, 139, 215, 0.55)";
+          fill = "rgba(161, 161, 170, 0.18)";
+          stroke = "rgba(255, 255, 255, 0.45)";
           strokeWidth = "2";
         } else if (isCore) {
-          // Glowing internal liquid plasma core suspended inside the glass
-          fill = "url(#liquidPlasmaCore)";
-          stroke = "rgba(0, 255, 255, 0.65)";
+          fill = "url(#liquidMercuryCore)";
+          stroke = "rgba(255, 255, 255, 0.65)";
           strokeWidth = "1.5";
         } else if (isFront) {
-          // Crystal clear front glass face with specular reflection & bright rim
           fill = "url(#frontGlassSheen)";
           stroke = "url(#frontGlassRim)";
           strokeWidth = "2.6";
@@ -1173,26 +1395,25 @@
               ${isFront ? `
                 <defs>
                   <linearGradient id="frontGlassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="rgba(255, 255, 255, 0.52)" />
-                    <stop offset="28%" stop-color="rgba(139, 234, 255, 0.16)" />
-                    <stop offset="55%" stop-color="rgba(255, 255, 255, 0.04)" />
-                    <stop offset="82%" stop-color="rgba(255, 139, 215, 0.18)" />
-                    <stop offset="100%" stop-color="rgba(255, 255, 255, 0.38)" />
+                    <stop offset="0%" stop-color="rgba(255, 255, 255, 0.55)" />
+                    <stop offset="30%" stop-color="rgba(255, 255, 255, 0.12)" />
+                    <stop offset="55%" stop-color="rgba(255, 255, 255, 0.03)" />
+                    <stop offset="82%" stop-color="rgba(212, 212, 216, 0.2)" />
+                    <stop offset="100%" stop-color="rgba(255, 255, 255, 0.4)" />
                   </linearGradient>
                   <linearGradient id="frontGlassRim" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stop-color="#ffffff" />
-                    <stop offset="45%" stop-color="#00ffff" />
-                    <stop offset="75%" stop-color="#ff8bd7" />
-                    <stop offset="100%" stop-color="#ffd86b" />
+                    <stop offset="50%" stop-color="#d4d4d8" />
+                    <stop offset="100%" stop-color="#ffffff" />
                   </linearGradient>
                 </defs>
               ` : ""}
               ${isCore ? `
                 <defs>
-                  <linearGradient id="liquidPlasmaCore" x1="0%" y1="100%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="rgba(0, 255, 255, 0.42)" />
-                    <stop offset="50%" stop-color="rgba(122, 167, 255, 0.35)" />
-                    <stop offset="100%" stop-color="rgba(255, 139, 215, 0.45)" />
+                  <linearGradient id="liquidMercuryCore" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="rgba(255, 255, 255, 0.35)" />
+                    <stop offset="50%" stop-color="rgba(161, 161, 170, 0.28)" />
+                    <stop offset="100%" stop-color="rgba(255, 255, 255, 0.42)" />
                   </linearGradient>
                 </defs>
               ` : ""}
@@ -1205,7 +1426,7 @@
       stack.innerHTML = html;
     }
 
-    /* Run 3D Liquid Glass Spark Loader + Micro-Sparks Physics */
+    /* Run 3D Liquid Glass Spark Loader (Monochrome Sparks) */
     function run3DLiquidSparkLoader(onComplete) {
       const bar = document.getElementById("glass-bar-liquid");
       const sparkCanvas = document.getElementById("loader-spark-canvas");
@@ -1219,7 +1440,7 @@
 
       function spawnSparks(count, burstMultiplier = 1) {
         if (!ctx || reducedMotion) return;
-        const colors = ["#ffffff", "#00ffff", "#8beaff", "#ff8bd7", "#ffd86b"];
+        const colors = ["#ffffff", "#e4e4e7", "#d4d4d8", "#a1a1aa"];
         for (let i = 0; i < count; i++) {
           const angle = Math.random() * Math.PI * 2;
           const radius = 58 + Math.random() * 42;
@@ -1267,7 +1488,7 @@
             ctx.lineWidth = s.size;
             ctx.lineCap = "round";
             ctx.shadowBlur = 12;
-            ctx.shadowColor = s.color;
+            ctx.shadowColor = "#ffffff";
             ctx.beginPath();
             ctx.moveTo(s.x, s.y);
             ctx.lineTo(s.x - s.vx * 3.4, s.y - s.vy * 3.4);
@@ -1312,7 +1533,7 @@
     window.addEventListener("load", () => {
       build3DLiquidGlassH();
       renderHomePage();
-      initAmbientParticles();
+      init3DBackground();
       const burger = document.getElementById("hamburger-btn");
       const navLinks = document.getElementById("nav-links");
       burger.addEventListener("click", () => {
