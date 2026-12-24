@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="HUSTLERS Esports Leadership — Founders & Management." />
-  <meta name="theme-color" content="#05070d" />
-  <title>Founders &amp; Team | HUSTLERS Esports</title>
+  <meta name="theme-color" content="#030303" />
+  <title>Founders & Team | HUSTLERS Esports</title>
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%238beaff'/%3E%3Cstop offset='100%25' stop-color='%237aa7ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2305070d'/%3E%3Cpath d='M16 14h9v14h14V14h9v36h-9V36H25v14h-9z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='100%25' stop-color='%238a8a8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050505'/%3E%3Cpath d='M16 14h9v14h14V14h9v36h-9V36H25v14h-9z' fill='url(%23g)'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;700;800;900&display=swap" rel="stylesheet" />
@@ -15,13 +15,12 @@
   <style>
     :root {
       color-scheme: dark;
-      --bg-void: #05070d;
-      --cyan: #8beaff;
-      --cyan-strong: #00ffff;
-      --blue: #7aa7ff;
-      --gold: #ffd86b;
-      --text-main: #f7fbff;
-      --text-muted: rgba(239, 247, 255, 0.74);
+      --bg-void: #030303;
+      --glass-white: #ffffff;
+      --glass-silver: #d4d4d8;
+      --gold-accent: #ffd86b;
+      --text-main: #ffffff;
+      --text-muted: rgba(255, 255, 255, 0.68);
       --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
       --font-display: "Orbitron", sans-serif;
       --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -32,62 +31,147 @@
       -webkit-touch-callout: none; box-sizing: border-box;
     }
     img, svg { -webkit-user-drag: none; }
-    html { scroll-behavior: smooth; scrollbar-color: rgba(139, 234, 255, 0.45) rgba(255, 255, 255, 0.04); }
+    html { scroll-behavior: smooth; scrollbar-color: rgba(255, 255, 255, 0.35) rgba(255, 255, 255, 0.03); }
 
     body {
       margin: 0; padding: 0; min-height: 100vh; font-family: var(--font-body); color: var(--text-main);
       background-color: var(--bg-void);
       background-image:
-        radial-gradient(ellipse at 12% 8%, rgba(41, 130, 255, 0.20), transparent 36%),
-        radial-gradient(ellipse at 88% 26%, rgba(170, 91, 255, 0.14), transparent 34%),
-        radial-gradient(ellipse at 50% 92%, rgba(0, 255, 255, 0.08), transparent 40%);
+        radial-gradient(ellipse at 18% 10%, rgba(255, 255, 255, 0.09), transparent 40%),
+        radial-gradient(ellipse at 85% 24%, rgba(200, 200, 200, 0.06), transparent 38%),
+        radial-gradient(ellipse at 50% 90%, rgba(255, 255, 255, 0.05), transparent 45%);
       background-attachment: fixed; overflow-x: hidden;
     }
     body::before {
       content: ""; position: fixed; inset: 0;
-      background: linear-gradient(135deg, rgba(3, 7, 17, 0.84), rgba(4, 8, 20, 0.68)), radial-gradient(ellipse at 50% 0%, rgba(93, 205, 255, 0.09), transparent 60%);
-      z-index: -2; pointer-events: none;
+      background:
+        linear-gradient(135deg, rgba(0, 0, 0, 0.65), rgba(10, 10, 10, 0.45)),
+        radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.08), transparent 60%);
+      z-index: -3; pointer-events: none;
     }
-    #ambient-particles { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; opacity: 0.65; }
+    body::after {
+      content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1; opacity: 0.16;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+    }
+
+    ::selection { background: rgba(255, 255, 255, 0.28); color: #000; }
+
+    /* =========================================================
+       3D ANIMATED MONOCHROME BACKGROUND
+       ========================================================= */
+    #bg-3d-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -2;
+      pointer-events: none;
+    }
+
+    .liquid-bg-orbs {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .liquid-bg-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(75px);
+      opacity: 0.22;
+      animation: liquidFloat 14s ease-in-out infinite alternate;
+    }
+    .orb-1 {
+      width: 440px; height: 440px; top: -120px; left: -100px;
+      background: radial-gradient(circle, #ffffff 0%, #52525b 45%, transparent 72%);
+    }
+    .orb-2 {
+      width: 380px; height: 380px; bottom: -100px; right: -80px;
+      background: radial-gradient(circle, #e4e4e7 0%, #3f3f46 50%, transparent 74%);
+      animation-delay: -5s; animation-duration: 18s;
+    }
+    .orb-3 {
+      width: 300px; height: 300px; top: 40%; left: 55%;
+      background: radial-gradient(circle, #ffffff 0%, transparent 68%);
+      opacity: 0.1; animation-delay: -9s; animation-duration: 21s;
+    }
+    @keyframes liquidFloat {
+      0%   { transform: translate3d(0, 0, 0) scale(1); }
+      50%  { transform: translate3d(40px, -30px, 0) scale(1.12); }
+      100% { transform: translate3d(-30px, 35px, 0) scale(0.94); }
+    }
+
     .app-shell { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 16px 90px; }
 
     .glass-panel {
       position: relative; isolation: isolate;
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.085), rgba(255, 255, 255, 0.025) 55%, rgba(139, 234, 255, 0.035));
-      border: 1px solid rgba(255, 255, 255, 0.13); border-top-color: rgba(255, 255, 255, 0.24); border-radius: 26px;
-      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(26px) saturate(155%); -webkit-backdrop-filter: blur(26px) saturate(155%);
-      overflow: hidden; margin-bottom: 24px;
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.085) 0%,
+        rgba(255, 255, 255, 0.025) 50%,
+        rgba(255, 255, 255, 0.05) 100%
+      );
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-top-color: rgba(255, 255, 255, 0.34);
+      border-left-color: rgba(255, 255, 255, 0.22);
+      border-radius: 26px;
+      box-shadow:
+        0 24px 64px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(28px) saturate(110%);
+      -webkit-backdrop-filter: blur(28px) saturate(110%);
+      overflow: hidden;
+      transition: border-color 0.35s ease, box-shadow 0.35s ease;
+      margin-bottom: 24px;
+    }
+    .glass-panel::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none; z-index: -1;
+      background: linear-gradient(118deg, rgba(255, 255, 255, 0.12) 0%, transparent 28%, transparent 68%, rgba(255, 255, 255, 0.06) 100%);
+      opacity: 0.85;
+    }
+    .glass-panel:hover {
+      border-color: rgba(255, 255, 255, 0.28);
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.72), 0 0 36px rgba(255, 255, 255, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.28);
     }
 
-    .liquid-text { font-family: var(--font-display); color: var(--text-main); text-shadow: 0 0 22px rgba(139, 234, 255, 0.16); letter-spacing: 0.04em; }
-    .section-kicker { font-family: var(--font-display); font-size: 11px; letter-spacing: 3px; color: var(--cyan); text-transform: uppercase; margin-bottom: 10px; display: inline-block; }
+    .liquid-text { font-family: var(--font-display); color: var(--text-main); text-shadow: 0 0 22px rgba(255, 255, 255, 0.18); letter-spacing: 0.04em; }
+    .section-kicker { font-family: var(--font-display); font-size: 11px; letter-spacing: 3px; color: rgba(255, 255, 255, 0.72); text-transform: uppercase; margin-bottom: 10px; display: inline-block; }
     .panel-pad { padding: clamp(22px, 3.5vw, 34px); }
     .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 
     .sub-glass-card {
       background: linear-gradient(135deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.015));
-      border: 1px solid rgba(255, 255, 255, 0.11); border-radius: 20px; padding: 22px;
-      transition: transform 0.3s var(--ease-out), border-color 0.3s ease;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-top-color: rgba(255, 255, 255, 0.24);
+      border-radius: 20px; padding: 22px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      transition: transform 0.3s var(--ease-out), border-color 0.3s ease, box-shadow 0.3s ease;
     }
-    .sub-glass-card:hover { transform: translateY(-4px); border-color: rgba(139, 234, 255, 0.32); }
+    .sub-glass-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 255, 255, 0.36);
+      box-shadow: 0 20px 46px rgba(0, 0, 0, 0.62), 0 0 26px rgba(255, 255, 255, 0.08);
+    }
     .sub-glass-card.undefined-slot {
       border-style: dashed;
-      border-color: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.18);
       opacity: 0.72;
     }
 
     .social-capsule {
       position: fixed; left: 18px; top: 50%; transform: translateY(-50%);
       display: flex; flex-direction: column; gap: 12px; padding: 14px 9px;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025));
-      border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 40px;
-      backdrop-filter: blur(26px) saturate(160%); -webkit-backdrop-filter: blur(26px) saturate(160%); z-index: 950;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 40px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(26px); -webkit-backdrop-filter: blur(26px); z-index: 950;
     }
-    .social-link { width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; border-radius: 50%; text-decoration: none; transition: all 0.3s var(--ease-out); }
-    .social-link svg { width: 17px; height: 17px; fill: rgba(240, 249, 255, 0.72); }
-    .social-link:hover { background: rgba(139, 234, 255, 0.13); transform: scale(1.08); }
-    .social-link:hover svg { fill: var(--cyan); }
+    .social-link { width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid transparent; text-decoration: none; transition: all 0.3s var(--ease-out); }
+    .social-link svg { width: 17px; height: 17px; fill: rgba(255, 255, 255, 0.72); transition: fill 0.25s ease; }
+    .social-link:hover { background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.38); box-shadow: 0 0 20px rgba(255, 255, 255, 0.18); transform: scale(1.08); }
+    .social-link:hover svg { fill: #ffffff; }
 
     .header {
       position: sticky; top: 14px; z-index: 900; display: flex; justify-content: space-between; align-items: center;
@@ -96,31 +180,34 @@
     .brand-cluster { display: flex; align-items: center; gap: 12px; text-decoration: none; }
     .logo-badge {
       display: grid; place-items: center; width: 40px; height: 40px; border-radius: 13px;
-      background: linear-gradient(145deg, rgba(139, 234, 255, 0.22), rgba(122, 167, 255, 0.08));
-      border: 1px solid rgba(139, 234, 255, 0.28); font-family: var(--font-display); font-weight: 900; font-size: 18px; color: var(--cyan);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.05));
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 0 22px rgba(255, 255, 255, 0.12);
+      font-family: var(--font-display); font-weight: 900; font-size: 18px; color: #ffffff;
     }
     .brand-title { font-family: var(--font-display); font-weight: 800; font-size: 15px; letter-spacing: 3px; color: #fff; }
-    .brand-sub { display: block; font-size: 9px; letter-spacing: 2px; color: var(--cyan); opacity: 0.78; margin-top: 2px; }
+    .brand-sub { display: block; font-size: 9px; letter-spacing: 2px; color: rgba(255, 255, 255, 0.68); margin-top: 2px; }
 
     .nav-links ul { list-style: none; display: flex; gap: clamp(14px, 2.4vw, 28px); padding: 0; margin: 0; align-items: center; }
     .nav-links li { position: relative; padding: 6px 0; }
     .nav-link-item {
       display: inline-block; text-decoration: none; font-family: var(--font-display); font-size: 10.5px; letter-spacing: 1.8px;
-      color: #fff; opacity: 0.72; padding: 6px 4px; transition: all 0.3s ease; text-transform: uppercase; white-space: nowrap;
+      color: #fff; opacity: 0.68; padding: 6px 4px; transition: all 0.3s ease; text-transform: uppercase; white-space: nowrap;
     }
     .nav-links li::after {
       content: ""; position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; border-radius: 4px;
-      background: linear-gradient(90deg, var(--blue), var(--cyan)); box-shadow: 0 0 8px var(--cyan-strong);
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.4), #ffffff, rgba(255, 255, 255, 0.4));
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
       transition: all 0.3s ease; transform: translateX(-50%);
     }
-    .nav-links li:hover .nav-link-item, .nav-links li.active .nav-link-item { opacity: 1; color: var(--cyan); letter-spacing: 2.2px; }
+    .nav-links li:hover .nav-link-item, .nav-links li.active .nav-link-item { opacity: 1; color: #ffffff; letter-spacing: 2.2px; text-shadow: 0 0 16px rgba(255, 255, 255, 0.5); }
     .nav-links li:hover::after, .nav-links li.active::after { width: 100%; }
 
     .hamburger-btn {
-      display: none; width: 44px; height: 44px; border-radius: 14px; background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.16); color: #fff; cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; padding: 10px;
+      display: none; width: 44px; height: 44px; border-radius: 14px; background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.22); color: #fff; cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; padding: 10px;
     }
-    .hamburger-btn span { display: block; width: 20px; height: 2px; background: var(--cyan); border-radius: 2px; transition: transform 0.3s ease, opacity 0.3s ease; }
+    .hamburger-btn span { display: block; width: 20px; height: 2px; background: #ffffff; border-radius: 2px; transition: transform 0.3s ease, opacity 0.3s ease; }
     .hamburger-btn.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
     .hamburger-btn.open span:nth-child(2) { opacity: 0; }
     .hamburger-btn.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
@@ -130,7 +217,7 @@
       position: absolute; top: 0; left: 50%; transform: translateX(-50%); z-index: 10; width: 78px; height: 56px;
       display: flex; align-items: center; justify-content: center; pointer-events: none;
       animation: crownFloat 3.4s ease-in-out infinite;
-      filter: drop-shadow(0 0 18px rgba(255, 216, 107, 0.75)) drop-shadow(0 0 34px rgba(245, 158, 11, 0.45));
+      filter: drop-shadow(0 0 18px rgba(255, 216, 107, 0.85)) drop-shadow(0 0 34px rgba(245, 158, 11, 0.5));
     }
     @keyframes crownFloat {
       0%, 100% { transform: translateX(-50%) translateY(0px) rotate(-2deg); }
@@ -139,49 +226,57 @@
 
     .mastermind-card {
       position: relative; border-radius: 26px; padding: clamp(24px, 4vw, 36px);
-      background: linear-gradient(135deg, rgba(255, 216, 107, 0.13), rgba(245, 158, 11, 0.04) 50%, rgba(255, 255, 255, 0.03));
-      border: 1px solid rgba(255, 216, 107, 0.42); border-top-color: rgba(255, 236, 179, 0.7);
-      box-shadow: 0 24px 65px rgba(0, 0, 0, 0.45), 0 0 45px rgba(255, 216, 107, 0.14), inset 0 1px 0 rgba(255, 236, 179, 0.25);
-      backdrop-filter: blur(26px) saturate(160%); -webkit-backdrop-filter: blur(26px) saturate(160%);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04) 55%, rgba(0, 0, 0, 0.35));
+      border: 1px solid rgba(255, 255, 255, 0.45); border-top-color: #ffffff;
+      box-shadow: 0 24px 65px rgba(0, 0, 0, 0.72), 0 0 45px rgba(255, 255, 255, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px);
       display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: center;
     }
-    .mastermind-avatar { width: 100%; aspect-ratio: 1 / 1; border-radius: 22px; overflow: hidden; border: 2px solid rgba(255, 216, 107, 0.65); background: #0b0904; }
+    .mastermind-avatar {
+      width: 100%; aspect-ratio: 1 / 1; border-radius: 22px; overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.72);
+      box-shadow: 0 0 28px rgba(255, 255, 255, 0.18);
+      background: #070707;
+    }
     .mastermind-avatar img { width: 100%; height: 100%; object-fit: cover; }
 
     .gold-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; }
     .gold-pill {
       padding: 6px 13px; border-radius: 999px; font-family: var(--font-display); font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
-      background: linear-gradient(135deg, rgba(255, 216, 107, 0.24), rgba(245, 158, 11, 0.12));
-      border: 1px solid rgba(255, 216, 107, 0.52); color: var(--gold);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.06));
+      border: 1px solid rgba(255, 255, 255, 0.55); color: #ffffff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
     }
 
     .blue-pill {
       display: inline-block; padding: 5px 12px; border-radius: 999px; font-family: var(--font-display); font-size: 9.5px; font-weight: 700; letter-spacing: 1.5px;
-      background: linear-gradient(135deg, rgba(122, 167, 255, 0.22), rgba(139, 234, 255, 0.1));
-      border: 1px solid rgba(122, 167, 255, 0.45); color: #9ec5ff; margin: 8px 0 12px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.04));
+      border: 1px solid rgba(255, 255, 255, 0.36); color: #ffffff; margin: 8px 0 12px;
     }
 
     .muted-pill {
       display: inline-block; padding: 5px 12px; border-radius: 999px; font-family: var(--font-display); font-size: 9.5px; font-weight: 700; letter-spacing: 1.5px;
       background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.16); color: var(--text-muted); margin: 8px 0 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18); color: var(--text-muted); margin: 8px 0 12px;
     }
 
-    .avatar-box { width: 100%; aspect-ratio: 1 / 1; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.15); margin-bottom: 14px; background: #080c17; }
-    .avatar-box img { width: 100%; height: 100%; object-fit: cover; }
+    .avatar-box { width: 100%; aspect-ratio: 1 / 1; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.18); margin-bottom: 14px; background: #070707; }
+    .avatar-box img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s var(--ease-out); }
+    .sub-glass-card:hover .avatar-box img { transform: scale(1.05); }
 
     .social-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
     .mini-social-btn {
       display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 10px;
-      background: rgba(139, 234, 255, 0.1); border: 1px solid rgba(139, 234, 255, 0.25); color: var(--cyan);
+      background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.28); color: #ffffff;
       font-family: var(--font-display); font-size: 9px; letter-spacing: 1px; text-decoration: none; transition: all 0.25s ease;
     }
-    .mini-social-btn:hover { background: var(--cyan); color: #05070d; transform: translateY(-2px); }
+    .mini-social-btn:hover { background: #ffffff; color: #050505; transform: translateY(-2px); }
 
     #toast-notice {
       position: fixed; bottom: 22px; right: 22px; z-index: 9999; padding: 12px 18px; border-radius: 14px;
-      background: rgba(8, 14, 28, 0.88); border: 1px solid rgba(139, 234, 255, 0.38); backdrop-filter: blur(20px);
-      color: var(--cyan); font-family: var(--font-display); font-size: 10px; letter-spacing: 1.4px;
+      background: rgba(10, 10, 10, 0.9); border: 1px solid rgba(255, 255, 255, 0.38); backdrop-filter: blur(20px);
+      color: #ffffff; font-family: var(--font-display); font-size: 10px; letter-spacing: 1.4px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65);
       opacity: 0; transform: translateY(14px); pointer-events: none; transition: opacity 0.3s ease, transform 0.3s ease;
     }
     #toast-notice.show { opacity: 1; transform: translateY(0); }
@@ -195,8 +290,8 @@
     @media (max-width: 768px) {
       .hamburger-btn { display: flex; }
       .nav-links {
-        position: absolute; top: calc(100% + 10px); left: 0; right: 0; background: rgba(7, 11, 22, 0.94);
-        border: 1px solid rgba(139, 234, 255, 0.22); border-radius: 20px; padding: 16px; backdrop-filter: blur(28px); display: none;
+        position: absolute; top: calc(100% + 10px); left: 0; right: 0; background: rgba(8, 8, 8, 0.94);
+        border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 20px; padding: 16px; backdrop-filter: blur(28px); display: none;
       }
       .nav-links.mobile-open { display: block; }
       .nav-links ul { flex-direction: column; gap: 10px; }
@@ -204,10 +299,28 @@
       .nav-link-item { width: 100%; padding: 12px; font-size: 11px; }
       .grid-3 { grid-template-columns: 1fr; }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
   </style>
 </head>
 <body>
-  <canvas id="ambient-particles" aria-hidden="true"></canvas>
+  <!-- Liquid Glass Ambient Background Orbs -->
+  <div class="liquid-bg-orbs" aria-hidden="true">
+    <div class="liquid-bg-orb orb-1"></div>
+    <div class="liquid-bg-orb orb-2"></div>
+    <div class="liquid-bg-orb orb-3"></div>
+  </div>
+
+  <!-- Interactive 3D Animated Monochrome Scene -->
+  <canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
+
   <aside class="social-capsule" id="global-social-capsule" aria-label="Official HUSTLERS Social Channels"></aside>
 
   <div class="app-shell">
@@ -228,7 +341,7 @@
           <li><a class="nav-link-item" href="games.html">Games</a></li>
           <li class="active"><a class="nav-link-item" href="team.html">Team</a></li>
           <li><a class="nav-link-item" href="contact.html">Contact</a></li>
-          <li><a class="nav-link-item" href="rules.html">Rules &amp; Regulations</a></li>
+          <li><a class="nav-link-item" href="rules.html">Rules & Regulations</a></li>
         </ul>
       </nav>
     </header>
@@ -236,7 +349,7 @@
     <main id="page-team">
       <div class="glass-panel panel-pad">
         <span class="section-kicker">// EXECUTIVE LEADERSHIP</span>
-        <h1 class="liquid-text" style="font-size: clamp(22px, 3.4vw, 32px); margin: 0 0 10px;">FOUNDERS &amp; MANAGEMENT</h1>
+        <h1 class="liquid-text" style="font-size: clamp(22px, 3.4vw, 32px); margin: 0 0 10px;">FOUNDERS & MANAGEMENT</h1>
         <p style="color: var(--text-muted); font-size: 14px; line-height: 1.7; margin: 0 0 24px;">
           HUSTLERS leadership and co-founders guiding competitive operations, roster structure, and organization growth.
         </p>
@@ -244,7 +357,7 @@
         <div class="mastermind-wrapper" id="main-founder-container"></div>
 
         <div style="margin-top: 32px;">
-          <span class="section-kicker" style="color: #9ec5ff;">// FOUNDERS &amp; CO-FOUNDERS</span>
+          <span class="section-kicker" style="color: rgba(255, 255, 255, 0.78);">// FOUNDERS & CO-FOUNDERS</span>
           <div class="grid-3" id="co-founders-grid"></div>
         </div>
       </div>
@@ -255,7 +368,7 @@
         <div class="liquid-text" style="font-size: 14px; font-weight: 800; letter-spacing: 2px;">HUSTLERS ESPORTS</div>
         <div style="font-size: 11.5px; color: var(--text-muted); margin-top: 4px;">Static GitHub Pages Edition • Client-side deterrents active.</div>
       </div>
-      <a id="footer-email-link" href="#" style="color: var(--cyan); text-decoration: none; font-family: var(--font-display); font-size: 11px; letter-spacing: 1.4px;"></a>
+      <a id="footer-email-link" href="#" style="color: #ffffff; text-decoration: none; font-family: var(--font-display); font-size: 11px; letter-spacing: 1.4px;"></a>
     </footer>
   </div>
 
@@ -287,101 +400,54 @@
         },
         coFounders: [
           {
-            fullName: "Suprim Shrestha",
-            dob: "2009-07-08",
-            designation: "FOUNDER",
+            fullName: "Suprim Shrestha", dob: "2009-07-08", designation: "FOUNDER",
             bio: "Co-founder supporting roster coordination, scrim discipline, and competitive team morale.",
             photo: "founder2.png",
-            socials: {
-              instagram: "https://www.instagram.com/7teen_1seven?dmpr=MXV5ZmFtNm1yb3F1aA==",
-              gmail: "",
-              facebook: "",
-              tiktok: ""
-            },
+            socials: { instagram: "https://www.instagram.com/7teen_1seven?dmpr=MXV5ZmFtNm1yb3F1aA==", gmail: "", facebook: "", tiktok: "" },
             isUndefined: false
           },
           {
-            fullName: "Soham Gurung",
-            dob: "2009-06-06",
-            designation: "FOUNDER",
+            fullName: "Soham Gurung", dob: "2009-06-06", designation: "FOUNDER",
             bio: "Co-founder assisting with player scouting, community moderation, and match scheduling.",
             photo: "founder3.png",
-            socials: {
-              instagram: "https://www.instagram.com/sohamgrg32?bqrl=Y2lmMmZhMWpvdTZ5",
-              gmail: "",
-              facebook: "",
-              tiktok: ""
-            },
+            socials: { instagram: "https://www.instagram.com/sohamgrg32?bqrl=Y2lmMmZhMWpvdTZ5", gmail: "", facebook: "", tiktok: "" },
             isUndefined: false
           },
           {
-            fullName: "Pratham Thapa",
-            dob: "2010-01-30",
-            designation: "FOUNDER",
+            fullName: "Pratham Thapa", dob: "2010-01-30", designation: "FOUNDER",
             bio: "Co-founder dedicated to squad unity, training consistency, and upholding HUSTLERS standards.",
             photo: "founder4.png",
-            socials: {
-              instagram: "https://www.instagram.com/prathamthapa2?hvrq=aWtobnJxN2kxc2tv",
-              gmail: "",
-              facebook: "",
-              tiktok: ""
-            },
+            socials: { instagram: "https://www.instagram.com/prathamthapa2?hvrq=aWtobnJxN2kxc2tv", gmail: "", facebook: "", tiktok: "" },
             isUndefined: false
           },
           {
-            fullName: "Pramish Rawal",
-            dob: "2008-06-30",
-            designation: "CO-FOUNDER",
+            fullName: "Pramish Rawal", dob: "2008-06-30", designation: "CO-FOUNDER",
             bio: "Co-founder contributing to competitive readiness, team synergy, and leadership operations.",
             photo: "co-founder1.png",
-            socials: {
-              instagram: "https://www.instagram.com/yuvraj_xettri10?hvrq=MWV6ZG9wNDJwNGFsbw==",
-              gmail: "",
-              facebook: "",
-              tiktok: ""
-            },
+            socials: { instagram: "https://www.instagram.com/yuvraj_xettri10?hvrq=MWV6ZG9wNDJwNGFsbw==", gmail: "", facebook: "", tiktok: "" },
             isUndefined: false
           },
           {
-            fullName: "Suyog Subedi",
-            dob: "2008-11-25",
-            designation: "CO-FOUNDER",
+            fullName: "Suyog Subedi", dob: "2008-11-25", designation: "CO-FOUNDER",
             bio: "Co-founder focused on tactical execution, squad discipline, and team development.",
             photo: "co-founder2.png",
-            socials: {
-              instagram: "https://www.instagram.com/suyog.subedi?evlk=ajMxamhlZXJhbWNn",
-              gmail: "",
-              facebook: "",
-              tiktok: ""
-            },
+            socials: { instagram: "https://www.instagram.com/suyog.subedi?evlk=ajMxamhlZXJhbWNn", gmail: "", facebook: "", tiktok: "" },
             isUndefined: false
           },
           {
-            fullName: "Undefined",
-            dob: "",
-            designation: "UNDEFINED",
+            fullName: "Undefined", dob: "", designation: "UNDEFINED",
             bio: "Co-founder slot currently unassigned and marked as undefined.",
-            photo: "co-founder3.png",
-            socials: {},
-            isUndefined: true
+            photo: "co-founder3.png", socials: {}, isUndefined: true
           },
           {
-            fullName: "Undefined",
-            dob: "",
-            designation: "UNDEFINED",
+            fullName: "Undefined", dob: "", designation: "UNDEFINED",
             bio: "Co-founder slot currently unassigned and marked as undefined.",
-            photo: "co-founder4.png",
-            socials: {},
-            isUndefined: true
+            photo: "co-founder4.png", socials: {}, isUndefined: true
           },
           {
-            fullName: "Undefined",
-            dob: "",
-            designation: "UNDEFINED",
+            fullName: "Undefined", dob: "", designation: "UNDEFINED",
             bio: "Co-founder slot currently unassigned and marked as undefined.",
-            photo: "co-founder5.png",
-            socials: {},
-            isUndefined: true
+            photo: "co-founder5.png", socials: {}, isUndefined: true
           }
         ]
       }
@@ -427,10 +493,10 @@
       return isNaN(d.getTime()) ? sanitizeText(dobString) : d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
     }
 
-    function createAvatarPlaceholder(label, isGold = false) {
-      const c1 = isGold ? "#ffd86b" : "#8beaff";
-      const c2 = isGold ? "#f59e0b" : "#7aa7ff";
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="av" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#070b16"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect width="400" height="400" fill="url(#av)"/><circle cx="200" cy="145" r="56" fill="none" stroke="${c1}" stroke-width="3" opacity="0.85"/><path d="M105 325 C105 255, 295 255, 295 325" fill="none" stroke="${c2}" stroke-width="3" opacity="0.85"/><text x="200" y="365" text-anchor="middle" fill="${c1}" font-family="Orbitron, sans-serif" font-size="14" letter-spacing="3">${label}</text></svg>`;
+    function createAvatarPlaceholder(label, isChrome = false) {
+      const c1 = isChrome ? "#ffffff" : "#d4d4d8";
+      const c2 = isChrome ? "#e4e4e7" : "#71717a";
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="av" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#050505"/><stop offset="100%" stop-color="#18181b"/></linearGradient></defs><rect width="400" height="400" fill="url(#av)"/><circle cx="200" cy="145" r="56" fill="none" stroke="${c1}" stroke-width="2.5" opacity="0.85"/><path d="M105 325 C105 255, 295 255, 295 325" fill="none" stroke="${c2}" stroke-width="2.5" opacity="0.85"/><text x="200" y="365" text-anchor="middle" fill="${c1}" font-family="Orbitron, sans-serif" font-size="14" letter-spacing="3">${label}</text></svg>`;
       return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
     }
 
@@ -462,9 +528,9 @@
         <div class="mastermind-card">
           <div class="mastermind-avatar"><img src="${mfPhoto}" alt="${sanitizeText(mf.fullName)}" onerror="this.src='${mfFallback}'" /></div>
           <div>
-            <div style="font-family: var(--font-display); font-size: 10px; letter-spacing: 2.2px; color: var(--gold);">// SUPREME LEADERSHIP • HUSTLERS</div>
-            <h2 class="liquid-text" style="font-size: clamp(20px, 3vw, 26px); margin: 6px 0 4px; color: #fff8db;">${sanitizeText(mf.fullName)}</h2>
-            <div style="font-family: var(--font-display); font-size: 11px; letter-spacing: 1.4px; color: var(--gold);">
+            <div style="font-family: var(--font-display); font-size: 10px; letter-spacing: 2.2px; color: rgba(255, 255, 255, 0.78);">// SUPREME LEADERSHIP • HUSTLERS</div>
+            <h2 class="liquid-text" style="font-size: clamp(20px, 3vw, 26px); margin: 6px 0 4px; color: #ffffff;">${sanitizeText(mf.fullName)}</h2>
+            <div style="font-family: var(--font-display); font-size: 11px; letter-spacing: 1.4px; color: rgba(255, 255, 255, 0.85);">
               DOB: ${formatDisplayDob(mf.dob)} • AGE: ${mfAge.valid ? `${mfAge.years} YEARS (${mfAge.days} DAYS)` : "N/A"}
             </div>
             <div class="gold-badges">${mf.designations.map((r) => `<span class="gold-pill">${sanitizeText(r)}</span>`).join("")}</div>
@@ -490,7 +556,7 @@
             <div class="avatar-box"><img src="${cfPhoto}" alt="${sanitizeText(cf.fullName)}" loading="lazy" onerror="this.src='${cfFallback}'" /></div>
             <h3 class="liquid-text" style="font-size: 16px; margin: 0 0 4px;">${sanitizeText(cf.fullName)}</h3>
             <div class="${cf.isUndefined ? "muted-pill" : "blue-pill"}">${sanitizeText(cf.designation)}</div>
-            <div style="font-family: var(--font-display); font-size: 10px; letter-spacing: 1.2px; color: ${cf.isUndefined ? "var(--text-muted)" : "#9ec5ff"}; margin-bottom: 10px;">
+            <div style="font-family: var(--font-display); font-size: 10px; letter-spacing: 1.2px; color: ${cf.isUndefined ? "var(--text-muted)" : "rgba(255,255,255,0.78)"}; margin-bottom: 10px;">
               ${cf.isUndefined ? "DOB: UNDEFINED • AGE: UNDEFINED" : `DOB: ${formatDisplayDob(cf.dob)} • AGE: ${cfAge.valid ? `${cfAge.years} YRS` : "N/A"}`}
             </div>
             <p style="color: var(--text-muted); font-size: 13px; line-height: 1.65; margin: 0 0 12px;">${sanitizeText(cf.bio)}</p>
@@ -500,26 +566,188 @@
       }).join("");
     }
 
-    function initAmbientParticles() {
-      const canvas = document.getElementById("ambient-particles");
-      if (!canvas || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    /* =========================================================
+       3D ANIMATED BACKGROUND ENGINE (Matches index.html & games.html)
+       ========================================================= */
+    function init3DBackground() {
+      const canvas = document.getElementById("bg-3d-canvas");
+      if (!canvas) return;
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       const ctx = canvas.getContext("2d");
-      let width = (canvas.width = window.innerWidth), height = (canvas.height = window.innerHeight);
-      window.addEventListener("resize", () => { width = canvas.width = window.innerWidth; height = canvas.height = window.innerHeight; });
-      const particles = Array.from({ length: width < 768 ? 22 : 42 }, () => ({
-        x: Math.random() * width, y: Math.random() * height, r: Math.random() * 1.8 + 0.6,
-        vx: (Math.random() - 0.5) * 0.28, vy: (Math.random() - 0.5) * 0.28, alpha: Math.random() * 0.45 + 0.15
-      }));
-      function draw() {
-        ctx.clearRect(0, 0, width, height);
-        for (const p of particles) {
-          p.x = (p.x + p.vx + width) % width; p.y = (p.y + p.vy + height) % height;
-          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(139, 234, 255, ${p.alpha})`; ctx.fill();
-        }
-        requestAnimationFrame(draw);
+
+      let width = 0, height = 0, dpr = 1;
+      function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        canvas.style.width = width + "px";
+        canvas.style.height = height + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       }
-      requestAnimationFrame(draw);
+      resize();
+      window.addEventListener("resize", resize);
+
+      let targetMX = 0, targetMY = 0, mx = 0, my = 0;
+      window.addEventListener("mousemove", (e) => {
+        targetMX = (e.clientX / width - 0.5) * 2;
+        targetMY = (e.clientY / height - 0.5) * 2;
+      }, { passive: true });
+
+      const FOV = 520;
+      function project(x, y, z, cx, cy) {
+        const scale = FOV / (FOV + z);
+        return { x: cx + x * scale, y: cy + y * scale, scale };
+      }
+
+      function rotate3D(p, rx, ry, rz) {
+        let { x, y, z } = p;
+        let cy = Math.cos(rx), sy = Math.sin(rx);
+        let y1 = y * cy - z * sy, z1 = y * sy + z * cy;
+        y = y1; z = z1;
+        let cx = Math.cos(ry), sx = Math.sin(ry);
+        let x2 = x * cx + z * sx, z2 = -x * sx + z * cx;
+        x = x2; z = z2;
+        let cz = Math.cos(rz), sz = Math.sin(rz);
+        return { x: x * cz - y * sz, y: x * sz + y * cz, z };
+      }
+
+      const octaVerts = [
+        { x: 0, y: -1, z: 0 }, { x: 1, y: 0, z: 0 }, { x: 0, y: 0, z: 1 },
+        { x: -1, y: 0, z: 0 }, { x: 0, y: 0, z: -1 }, { x: 0, y: 1, z: 0 }
+      ];
+      const octaEdges = [[0,1],[0,2],[0,3],[0,4],[5,1],[5,2],[5,3],[5,4],[1,2],[2,3],[3,4],[4,1]];
+
+      const cubeVerts = [
+        { x:-1, y:-1, z:-1 }, { x: 1, y:-1, z:-1 }, { x: 1, y: 1, z:-1 }, { x:-1, y: 1, z:-1 },
+        { x:-1, y:-1, z: 1 }, { x: 1, y:-1, z: 1 }, { x: 1, y: 1, z: 1 }, { x:-1, y: 1, z: 1 }
+      ];
+      const cubeEdges = [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
+
+      const shapes = Array.from({ length: width < 768 ? 5 : 8 }, (_, i) => ({
+        type: i % 2 === 0 ? "octa" : "cube",
+        x: (Math.random() - 0.5) * 900,
+        y: (Math.random() - 0.5) * 460 - 40,
+        z: 180 + Math.random() * 520,
+        size: 36 + Math.random() * 54,
+        rx: Math.random() * Math.PI, ry: Math.random() * Math.PI, rz: Math.random() * Math.PI,
+        vrx: (Math.random() - 0.5) * 0.008, vry: (Math.random() - 0.5) * 0.01, vrz: (Math.random() - 0.5) * 0.005,
+        floatPhase: Math.random() * Math.PI * 2
+      }));
+
+      const dust = Array.from({ length: width < 768 ? 45 : 85 }, () => ({
+        x: (Math.random() - 0.5) * 1400,
+        y: (Math.random() - 0.5) * 900,
+        z: Math.random() * 900 + 80,
+        r: Math.random() * 1.8 + 0.6,
+        speed: 0.35 + Math.random() * 0.65
+      }));
+
+      let time = 0;
+      function render() {
+        ctx.clearRect(0, 0, width, height);
+        mx += (targetMX - mx) * 0.04;
+        my += (targetMY - my) * 0.04;
+        const cx = width * 0.5 - mx * 36;
+        const cy = height * 0.5 - my * 22;
+
+        const horizonY = cy + height * 0.08;
+        const gridSpacing = 90, gridDepth = 1600, gridWidth = 1800;
+        const zOffset = (time * 38) % gridSpacing;
+
+        ctx.save();
+        for (let z = 120; z < gridDepth; z += gridSpacing) {
+          const curZ = z - zOffset;
+          if (curZ <= 10) continue;
+          const alpha = Math.max(0, 1 - curZ / gridDepth) * 0.16;
+          const p1 = project(-gridWidth, 240, curZ, cx, horizonY);
+          const p2 = project(gridWidth, 240, curZ, cx, horizonY);
+          ctx.beginPath();
+          ctx.moveTo(p1.x, p1.y);
+          ctx.lineTo(p2.x, p2.y);
+          ctx.strokeStyle = `rgba(255, 255, 255, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+        for (let x = -gridWidth; x <= gridWidth; x += 140) {
+          const pNear = project(x, 240, 20, cx, horizonY);
+          const pFar = project(x, 240, gridDepth, cx, horizonY);
+          const grad = ctx.createLinearGradient(pNear.x, pNear.y, pFar.x, pFar.y);
+          grad.addColorStop(0, "rgba(255, 255, 255, 0.18)");
+          grad.addColorStop(0.55, "rgba(255, 255, 255, 0.06)");
+          grad.addColorStop(1, "rgba(255, 255, 255, 0)");
+          ctx.beginPath();
+          ctx.moveTo(pNear.x, pNear.y);
+          ctx.lineTo(pFar.x, pFar.y);
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+        ctx.restore();
+
+        ctx.save();
+        const ringSegments = 72;
+        const ringR = Math.min(width, height) * 0.34;
+        ctx.beginPath();
+        for (let i = 0; i <= ringSegments; i++) {
+          const a = (i / ringSegments) * Math.PI * 2;
+          let pt = { x: Math.cos(a) * ringR, y: Math.sin(a) * ringR, z: 0 };
+          pt = rotate3D(pt, 0.9 + my * 0.18, time * 0.18 + mx * 0.2, time * 0.08);
+          const proj = project(pt.x, pt.y, pt.z + 420, cx, cy - 20);
+          if (i === 0) ctx.moveTo(proj.x, proj.y);
+          else ctx.lineTo(proj.x, proj.y);
+        }
+        ctx.strokeStyle = "rgba(255, 255, 255, 0.11)";
+        ctx.lineWidth = 1.4;
+        ctx.stroke();
+        ctx.restore();
+
+        for (const s of shapes) {
+          if (!reducedMotion) { s.rx += s.vrx; s.ry += s.vry; s.rz += s.vrz; }
+          const bob = Math.sin(time * 0.9 + s.floatPhase) * 18;
+          const verts = s.type === "octa" ? octaVerts : cubeVerts;
+          const edges = s.type === "octa" ? octaEdges : cubeEdges;
+          const projected = verts.map((v) => {
+            const r = rotate3D({ x: v.x * s.size, y: v.y * s.size, z: v.z * s.size }, s.rx, s.ry, s.rz);
+            return project(r.x + s.x, r.y + s.y + bob, r.z + s.z, cx, cy);
+          });
+          const depthAlpha = Math.max(0.08, Math.min(0.28, 1 - s.z / 820));
+          ctx.beginPath();
+          for (const [a, b] of edges) {
+            ctx.moveTo(projected[a].x, projected[a].y);
+            ctx.lineTo(projected[b].x, projected[b].y);
+          }
+          ctx.strokeStyle = `rgba(255, 255, 255, ${depthAlpha.toFixed(3)})`;
+          ctx.lineWidth = 1.1;
+          ctx.stroke();
+        }
+
+        for (const p of dust) {
+          if (!reducedMotion) {
+            p.z -= p.speed;
+            if (p.z < 30) {
+              p.z = 920;
+              p.x = (Math.random() - 0.5) * 1400;
+              p.y = (Math.random() - 0.5) * 900;
+            }
+          }
+          const proj = project(p.x, p.y, p.z, cx, cy);
+          if (proj.x < -10 || proj.x > width + 10 || proj.y < -10 || proj.y > height + 10) continue;
+          const alpha = Math.max(0.05, Math.min(0.65, 1 - p.z / 920));
+          const rad = Math.max(0.5, p.r * proj.scale * 1.4);
+          ctx.beginPath();
+          ctx.arc(proj.x, proj.y, rad, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 255, 255, ${alpha.toFixed(3)})`;
+          ctx.fill();
+        }
+
+        if (!reducedMotion) {
+          time += 0.016;
+          requestAnimationFrame(render);
+        }
+      }
+      render();
     }
 
     (function initClientDeterrents() {
@@ -546,7 +774,7 @@
       `;
 
       renderFounders();
-      initAmbientParticles();
+      init3DBackground();
       const burger = document.getElementById("hamburger-btn"), navLinks = document.getElementById("nav-links");
       burger.addEventListener("click", () => {
         const isOpen = navLinks.classList.toggle("mobile-open");
